@@ -1,5 +1,6 @@
 GamePlay
 * Add the mecanisms to create dynamically stars if the player hold breath longer than 3 seconds and expires correctly.
+* Make the level to be endless and add the possibility to leave the level whenever we want.
 * Move the player to the next "holding breath" location if he inspired to early (so he don't have to hold his breath longer than usually to be back in the "correct cycle" of the exercice)
 
 Sound
