@@ -15,5 +15,4 @@ Randomness
 Patient
 * Calibration system.
 * Building a lvl from a xml file
-* Saving progess data / user data (/!\ Medical data)
-> * Data to save : breathings made (number/length), time spend, frequence of sessions, etc...
+* Saving progess data / user data (/!\ Medical data). Example of data to save: breathings made (number/length), time spend, frequence of sessions, etc...
