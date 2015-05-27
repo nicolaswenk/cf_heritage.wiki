@@ -9,7 +9,6 @@ Sound
 * Create the soundTrigger with Fabric.
 
 Randomness
-* Correct the random stars creation.
 * Add randomness to a level / excercice.
 
 Optimization
