@@ -11,9 +11,6 @@ Sound
 Randomness
 * Add randomness to a level / excercice.
 
-Optimization
-* Delete the elements which leaves the screen
-
 Patient
 * Calibration system.
 * Building a lvl from a xml file
