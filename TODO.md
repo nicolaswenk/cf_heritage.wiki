@@ -1,6 +1,3 @@
-Doc
-* Comment the dynamical star creation.
-
 GamePlay
 * Add the mechanism to create dynamically stars if the player expires correctly.
 * Add the possibility to leave the level whenever we want.
