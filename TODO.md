@@ -7,7 +7,6 @@ GamePlay
 
 Sound
 * Define the soundTrigger in the excel file for the sound designer.
-* Create the soundTrigger with Fabric.
 
 Randomness
 * Add randomness to a level / excercise.
