@@ -5,9 +5,6 @@ GamePlay
 * Warn player of volume transitions.
 * Repeat the mountain background.
 
-Sound
-* Define the soundTrigger in the excel file for the sound designer.
-
 Randomness
 * Add randomness to a level / excercise.
 
